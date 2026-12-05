@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Document** | `docs/system-design.md` |
+| **Document** | `docs/system-design-v1.md` |
 | **Version** | 0.1 (draft for review) |
 | **Status** | System design stage of the SDLC |
-| **Input** | [`docs/mvp-spec.md`](./mvp-spec.md) (requirement IDs such as FR-011, NFR-021, AI-006 refer to it) |
+| **Input** | [`docs/mvp-spec-v1.md`](./mvp-spec-v1.md) (requirement IDs such as FR-011, NFR-021, AI-006 refer to it) |
 | **Next documents** | Backend design (`apps/api/docs/`) and frontend design (`apps/web/docs/`), written once those folders exist |
 
 ## 0. Purpose and boundaries of this document

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Document** | `docs/mvp-spec.md` |
+| **Document** | `docs/mvp-spec-v1.md` |
 | **Version** | 0.1 (draft for review) |
 | **Status** | Requirements stage of the SDLC |
 | **Next documents** | System design & architecture (high-level architecture, tech stack, data model), written after this spec is approved |
