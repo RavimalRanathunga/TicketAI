@@ -146,7 +146,7 @@ The system depends on an external LLM provider (and embedding capability) and on
 ### 6.3 Decisions confirmed by the project owner
 | # | Question | Decision | Consequence |
 |---|---|---|---|
-| Q-1 | Solo, part-time build and the §12 sequence? | **Confirmed: solo** | Milestones in §12 stay as sized |
+| Q-1 | Solo, part-time build and the §12 sequence? | **Confirmed: solo**; up to 5 developers may join later | Milestones in §12 stay sized for one developer; no plan change for now. Team growth is recorded as a possibility only |
 | Q-2 | Public or invite-only sign-up for the demo? | **Public sign-up** | Abuse controls (FR-015) and per-tenant AI quotas (FR-122) are needed to protect cost; consider raising FR-015 to Must |
 | Q-3 | UI languages at launch? | **English only** | Strings are still externalised (NFR-073) for later |
 | Q-4 | Commercial billing in the MVP? | **No billing** | Usage quotas only; billing stays in §11 out of scope |
